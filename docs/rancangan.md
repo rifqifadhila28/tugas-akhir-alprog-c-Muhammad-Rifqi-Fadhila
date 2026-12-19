@@ -1,12 +1,10 @@
 Rancangan Program Diecast Profit Tracker
 1. Flowchart
-
-Flowchart berikut menggambarkan alur kerja program Diecast Profit Tracker dari awal dijalankan hingga pengguna memilih untuk keluar.
+   Flowchart berikut menggambarkan alur kerja program Diecast Profit Tracker dari awal dijalankan hingga pengguna memilih untuk keluar.
 
 ![Flowchart Diecast Profit Tracker](Flowchart-Program.png)
 
 2. Rancangan Struct
-
 Program menggunakan `struct Diecast` untuk menyimpan data produk yang terdiri dari brand, model, modal, biaya tambahan, dan harga jual.
 
 ```c
@@ -67,5 +65,4 @@ int main() {
 
 5. Kendala dan Upaya Perbaikan
 Kendala yang saya alami selama pengerjaan adalah masalah pada VS Code. Setelah beberapa kali memperbaiki error pada program, file hasil kompilasi justru tidak dapat dijalankan karena diblokir oleh kebijakan keamanan Windows.
-
 Untuk mengatasi hal tersebut, saya mencoba menggunakan OnlineGDB sebagai alternatif untuk menjalankan dan menguji program. Dengan begitu, proses pengerjaan tetap dapat dilanjutkan meskipun terdapat kendala pada lingkungan pemrograman yang digunakan.
