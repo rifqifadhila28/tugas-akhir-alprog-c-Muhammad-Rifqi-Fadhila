@@ -1,4 +1,4 @@
-Laporan Akhir Diecast Profit Tracker
+## Laporan Akhir Diecast Profit Tracker
 
 1. Analisis Masalah
 Dalam kegiatan jual beli diecast, penjual perlu mengetahui keuntungan atau kerugian dari setiap produk yang terjual. Perhitungan tersebut tidak hanya bergantung pada modal dan harga jual, tetapi juga biaya tambahan seperti biaya packing dan administrasi.
