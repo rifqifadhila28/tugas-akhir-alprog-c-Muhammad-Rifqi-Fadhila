@@ -66,5 +66,6 @@ int main() {
 ```
 
 5. Kendala dan Upaya Perbaikan
-Kendala yang saya alami selama pengerjaan adalah file program yang telah dikompilasi melalui VS Code terkadang tidak dapat dijalankan karena diblokir oleh kebijakan keamanan Windows.
-Upaya yang dilakukan adalah menggunakan OnlineGDB untuk menjalankan dan menguji program sehingga proses pengembangan tetap dapat dilanjutkan.
+Kendala yang saya alami selama pengerjaan adalah masalah pada VS Code. Setelah beberapa kali memperbaiki error pada program, file hasil kompilasi justru tidak dapat dijalankan karena diblokir oleh kebijakan keamanan Windows.
+
+Untuk mengatasi hal tersebut, saya mencoba menggunakan OnlineGDB sebagai alternatif untuk menjalankan dan menguji program. Dengan begitu, proses pengerjaan tetap dapat dilanjutkan meskipun terdapat kendala pada lingkungan pemrograman yang digunakan.
