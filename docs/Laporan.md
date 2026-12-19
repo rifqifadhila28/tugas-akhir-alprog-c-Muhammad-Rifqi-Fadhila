@@ -32,7 +32,7 @@ Program menggunakan dua algoritma utama:
 
 Linear Search dipilih karena pencarian hanya dilakukan pada data yang jumlahnya terbatas dan tidak memerlukan proses pengurutan terlebih dahulu. Bubble Sort dipilih karena langkah kerjanya cukup sederhana dan sesuai untuk jumlah data yang relatif sedikit.
 
-5. Pembagian Fungsi Programttpi
+5. Pembagian Fungsi Program
 
 Program dibagi menjadi beberapa fungsi agar setiap proses memiliki tugas masing-masing.
 
