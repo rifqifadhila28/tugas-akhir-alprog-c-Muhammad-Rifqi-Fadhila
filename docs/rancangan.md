@@ -3,7 +3,7 @@ Rancangan Program Diecast Profit Tracker
 
 Flowchart berikut menggambarkan alur kerja program Diecast Profit Tracker dari awal dijalankan hingga pengguna memilih untuk keluar.
 
-![Flowchart Diecast Profit Tracker](flowchart.png)
+![Flowchart Diecast Profit Tracker](Flowchart-Program.png)
 
 2. Rancangan Struct
 
