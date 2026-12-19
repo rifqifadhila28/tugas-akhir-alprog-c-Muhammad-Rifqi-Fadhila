@@ -9,9 +9,13 @@ Melalui program ini, pengguna dapat mencatat data diecast, menghitung hasil penj
 Berikut fitur yang tersedia dalam program:
 
 1). Tambah Data Diecast : Memasukkan data brand, model, modal, biaya tambahan, dan harga jual
+
 2). Tampilkan Semua Data : Menampilkan seluruh data diecast yang telah dimasukkan
+
 3). Cari Data Berdasarkan Brand : Mencari data diecast berdasarkan nama brand
+
 4). Urutkan Berdasarkan Keuntungan : Mengurutkan data dari hasil penjualan terbesar hingga terkecil
+
 5). Rekapan Penjualan : Menampilkan jumlah data, total modal, total biaya tambahan, dan total hasil penjualan(untung atau rugi)
 
 3. Konsep Pemrograman yang Digunakan
