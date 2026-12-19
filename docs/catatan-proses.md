@@ -1,16 +1,34 @@
-# Catatan Proses Pengerjaan
+# Catatan Proses Pengembangan
 
-1. Tahap Perencanaan — 28 November 2026
-- Pekerjaan : Menentukan topik proyek dan mengidentifikasi masalah yang dapat diselesaikan menggunakan program C.
-- Kendala/Keputusan : Awalnya terdapat dua pilihan masalah yang ingin dijadikan proyek. Setelah mempertimbangkan tingkat kesulitan dan kemampuan dalam mengerjakannya, dipilih topik pencatatan keuntungan penjualan diecast karena dinilai lebih memungkinkan untuk diselesaikan.
-- Perubahan : Menetapkan proyek Diecast Profit Tracker dengan fitur tambah data, tampilkan data, pencarian, pengurutan keuntungan, dan rekap penjualan.
+## 1. Tahap Perencanaan — 28 November 2026
 
-2. Tahap Implementasi — 30 November 2026
-- Pekerjaan : Mulai membuat program menggunakan bahasa C dengan menerapkan struct, array, dan fungsi.
-- Kendala/Keputusan : Mengalami kendala ketika menjalankan program melalui VS Code karena file executable terblokir oleh Windows.
-- Perubahan : Menggunakan online compiler sebagai alternatif untuk menjalankan dan mengembangkan program.
+**Pekerjaan yang dilakukan:**  
+Menentukan ide program tugas akhir, yaitu Diecast Profit Tracker untuk membantu pencatatan penjualan dan perhitungan keuntungan atau kerugian dari penjualan diecast.
 
-3. Tahap Pengujian — 18 Desember 2026
-- Pekerjaan : Melakukan pengujian terhadap fitur-fitur utama program.
-- Kendala/Keputusan : Perlu memastikan setiap fitur berjalan sesuai harapan, termasuk ketika belum ada data dan ketika pengguna memasukkan angka yang tidak valid.
-- Perubahan : Melakukan pengujian alur normal, kondisi data kosong, pencarian, pengurutan, rekap, serta validasi input.
+**Kendala atau keputusan:**  
+Masih bingung menentukan fitur dan tingkat kesulitan program agar sesuai dengan materi yang sudah dipelajari.
+
+**Perubahan yang dilakukan:**  
+Memilih fitur utama berupa tambah data, tampilkan data, pencarian, pengurutan berdasarkan hasil penjualan, dan rekapitulasi.
+
+## 2. Tahap Implementasi — 30 November 2026
+
+**Pekerjaan yang dilakukan:**  
+Mulai membuat program menggunakan bahasa C dengan menerapkan `struct`, array, fungsi, serta algoritma pencarian dan pengurutan.
+
+**Kendala atau keputusan:**  
+Mengalami kendala saat menjalankan program karena file executable beberapa kali diblokir oleh Windows Application Control.
+
+**Perubahan yang dilakukan:**  
+Mencoba menjalankan dan menguji program melalui OnlineGDB sebagai alternatif untuk memastikan kode dapat dijalankan.
+
+## 3. Tahap Pengujian — 18 Desember 2026
+
+**Pekerjaan yang dilakukan:**  
+Melakukan pengujian terhadap fitur program, mulai dari penambahan data, pencarian, pengurutan, rekapitulasi, hingga validasi input.
+
+**Kendala atau keputusan:**  
+Perlu memastikan program dapat menangani input yang tidak sesuai, seperti nilai modal, biaya tambahan, dan harga jual yang tidak valid.
+
+**Perubahan yang dilakukan:**  
+Melakukan pengujian menggunakan beberapa skenario input, termasuk memasukkan biaya tambahan bernilai negatif. Program berhasil menolak input tersebut dengan menampilkan pesan bahwa biaya tambahan tidak valid.
