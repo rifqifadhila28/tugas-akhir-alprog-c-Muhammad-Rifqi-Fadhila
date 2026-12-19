@@ -11,11 +11,11 @@ Calon pengguna program ini adalah penjual diecast skala kecil maupun individu ya
 3. Solusi dan Batasan Program
 Solusi yang dibuat adalah program **Diecast Profit Tracker** menggunakan bahasa C. Program ini menyediakan beberapa fitur, yaitu:
 
-1. Menambahkan data diecast
-2. Menampilkan seluruh data yang telah dimasukkan
-3. Mencari data berdasarkan brand
-4. Mengurutkan data berdasarkan hasil penjualan
-5. Menampilkan rekap modal, biaya tambahan, dan hasil penjualan
+1) Menambahkan data diecast
+2) Menampilkan seluruh data yang telah dimasukkan
+3) Mencari data berdasarkan brand
+4) Mengurutkan data berdasarkan hasil penjualan
+5) Menampilkan rekap modal, biaya tambahan, dan hasil penjualan
 
 Hasil penjualan dihitung menggunakan rumus:
 Hasil Penjualan = Harga Jual - Modal - Biaya Tambahan
