@@ -101,7 +101,7 @@ Dokumen pendukung pengerjaan program:
 
 Video demonstrasi program Diecast Profit Tracker dapat dilihat melalui tautan berikut :
 
-Link video:.
+Link video: [https://youtu.be/\_SZKoAM_8G8?si=x-Hz2cQpggjSbQQb](https://youtu.be/_SZKoAM_8G8?si=x-Hz2cQpggjSbQQb)
 
 ## 10. Keterbatasan Program
 
